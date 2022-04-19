@@ -34,3 +34,8 @@ _Video (outlined rectangle tool):_
 
 ![Screen Recording - Made with RecordCast (5)](https://user-images.githubusercontent.com/50536495/163915707-73a78e79-cb9d-4b43-8677-c3852835b24f.gif)
 
+# Square tool
+The square tool gives you the ability to draw filled or outlined squares. It functions similarly to the rectangle tool, the only difference is that it allows you to draw perfect squares.
+
+![Screen Recording - Made with RecordCast (6)](https://user-images.githubusercontent.com/50536495/163916132-baeae7ee-4333-4e43-86ca-407f394569e3.gif)
+
