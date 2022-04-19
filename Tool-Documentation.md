@@ -56,3 +56,9 @@ _Video (outlined circle tool):_
 
 ![Screen Recording - Made with RecordCast (10)](https://user-images.githubusercontent.com/50536495/163923305-67bbd72e-a209-4d86-b8f2-7dd63483ba19.gif)
 
+# Spray tool
+The spray tool helps with simulating real life spray paint, but in pixel art form. By tapping on the spray paint icon (as demonstrated in the video below), the user can further cusotmize the tool's 'Radius' and 'Strength' values.
+
+_Video:_
+
+![Screen Recording - Made with RecordCast (11)](https://user-images.githubusercontent.com/50536495/163923701-c43d11ae-8218-43d5-ae07-8a308764ae30.gif)
