@@ -7,7 +7,7 @@ To use the tool, simply tap, and while holding your finger on the screen, move i
 
 _Video:_
 
-![Screen Recording - Made with RecordCast](https://user-images.githubusercontent.com/50536495/163913431-95583a27-73c9-467e-a7fd-172dc7bf1a43.gif)
+![Screen Recording - Made with RecordCast (1)](https://user-images.githubusercontent.com/50536495/163914613-5511386b-08cd-432e-87cf-f8c8df9a7b5c.gif)
 
 # Fill tool
 The fill tool 'fills' adjacent pixels which are similar in color value with the user's selected color. This tool is useful when you might want to color in large areas inside your projects.
