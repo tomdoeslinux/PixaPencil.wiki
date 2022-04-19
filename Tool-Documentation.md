@@ -62,3 +62,11 @@ The spray tool helps with simulating real life spray paint, but in pixel art for
 _Video:_
 
 ![Screen Recording - Made with RecordCast (11)](https://user-images.githubusercontent.com/50536495/163923701-c43d11ae-8218-43d5-ae07-8a308764ae30.gif)
+
+# Polygon tool
+The polygon tool allows you to draw polygonal paths by clicking on coordinates on the canvas. To start a new path, simply tap on the polygon icon (as demonstrated in the video below).
+
+_Video:_
+
+![Screen Recording - Made with RecordCast (12)](https://user-images.githubusercontent.com/50536495/163924028-72244c25-3462-4b4e-9bbb-8114f69842e9.gif)
+
