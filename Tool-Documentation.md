@@ -70,3 +70,10 @@ _Video:_
 
 ![Screen Recording - Made with RecordCast (12)](https://user-images.githubusercontent.com/50536495/163924028-72244c25-3462-4b4e-9bbb-8114f69842e9.gif)
 
+# Dither tool
+The dither tool allows you to draw checkerboard patterns. You will find this tool in many other pixel art apps, as it's renowned for its usefulness in shading or simply creating patterns. (Note that I am using a thicker brush for the video demonstration.)
+
+_Video:_
+
+![Screen Recording - Made with RecordCast (13)](https://user-images.githubusercontent.com/50536495/163924607-e4bfcd54-eec7-4051-baf8-3b4ebfa65c07.gif)
+
