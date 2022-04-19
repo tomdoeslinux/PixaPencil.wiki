@@ -45,4 +45,14 @@ _Video (outlined square tool):_
 
 ![Screen Recording - Made with RecordCast (8)](https://user-images.githubusercontent.com/50536495/163922880-dbfd6660-75b5-4aca-b313-e91a10851167.gif)
 
+# Circle tool
+The square tool gives you the ability to draw filled or outlined circles using a modified [midpoint circle algorithm](https://en.wikipedia.org/wiki/Midpoint_circle_algorithm).
+
+_Video (filled circle tool):_
+
+![Screen Recording - Made with RecordCast (9)](https://user-images.githubusercontent.com/50536495/163923269-06920fa4-eeae-49cc-a885-c386eb0c9c6d.gif)
+
+_Video (outlined circle tool):_
+
+![Screen Recording - Made with RecordCast (10)](https://user-images.githubusercontent.com/50536495/163923305-67bbd72e-a209-4d86-b8f2-7dd63483ba19.gif)
 
