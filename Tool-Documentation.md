@@ -19,4 +19,7 @@ _Video:_
 # Line tool
 Using [Bresenham's line algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm#:~:text=Bresenham's%20line%20algorithm%20is%20a,straight%20line%20between%20two%20points.), the line tool gives you the ability to draw pixelated lines.
 
+_Video:_
+
+![Screen Recording - Made with RecordCast (3)](https://user-images.githubusercontent.com/50536495/163915095-8846b57c-80a8-4ea2-be2a-09a094116942.gif)
 
