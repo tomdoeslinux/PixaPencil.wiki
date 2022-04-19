@@ -26,5 +26,11 @@ _Video:_
 # Rectangle tool
 The rectangle tool gives you the ability to draw filled or outlined rectangles.
 
-## Filled rectangle tool
-## Outlined rectangle tool
+_Video (filled rectangle tool):_
+
+![Screen Recording - Made with RecordCast (4)](https://user-images.githubusercontent.com/50536495/163915507-7cbab0f8-8d83-4938-a543-58479f3f58fe.gif)
+
+_Video (outlined rectangle tool):_
+
+![Screen Recording - Made with RecordCast (5)](https://user-images.githubusercontent.com/50536495/163915707-73a78e79-cb9d-4b43-8677-c3852835b24f.gif)
+
