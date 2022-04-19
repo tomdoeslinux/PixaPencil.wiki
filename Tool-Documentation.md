@@ -12,6 +12,10 @@ _Video:_
 # Fill tool
 The fill tool 'fills' adjacent pixels which are similar in color value with the user's selected color. This tool is useful when you might want to color in large areas inside your projects.
 
+_Video:_
+
+![Screen Recording - Made with RecordCast (2)](https://user-images.githubusercontent.com/50536495/163914843-ce51cb6b-316e-45d3-8133-91561dea5ef0.gif)
+
 # Line tool
 Using [Bresenham's line algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm#:~:text=Bresenham's%20line%20algorithm%20is%20a,straight%20line%20between%20two%20points.), the line tool gives you the ability to draw pixelated lines.
 
