@@ -77,3 +77,5 @@ _Video:_
 
 ![Screen Recording - Made with RecordCast (13)](https://user-images.githubusercontent.com/50536495/163924607-e4bfcd54-eec7-4051-baf8-3b4ebfa65c07.gif)
 
+# Shading tool
+The shading tool - as the name suggests - allows you to darken/lighten certain areas on the canvas. Simply tap on the tool icon to change shading modes (from lighten to darken or darken to lighten). 
